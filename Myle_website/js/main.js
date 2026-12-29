@@ -725,7 +725,7 @@ function initFooter() {
         <h2>Let's connect.</h2>
         <p>Available for UX/UI, interactive media, and digital design opportunities.</p>
         <div class="contact-actions" aria-label="Main contact links">
-          <a class="footer-cv-link is-primary" href="${base}assets/My-Le-CV.pdf" target="_blank" rel="noopener">Open CV</a>
+          <a class="footer-cv-link is-primary" href="https://drive.google.com/file/d/1KYzOTbAax32yjDewGmjeA5C_kvU2sVl9/view?usp=sharing" target="_blank" rel="noopener">Open CV</a>
           <a class="footer-cv-link" href="mailto:mylenguyentuong@gmail.com">Email me</a>
           <a class="footer-cv-link" href="https://www.linkedin.com/in/my-le-002452354/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
