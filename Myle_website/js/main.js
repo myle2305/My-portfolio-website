@@ -569,6 +569,82 @@ const projects = {
       }
     ],
     hero: "../assets/sg.jpg"
+  },
+  "bin-there-found-trash": {
+    title: "Bin There, Found Trash",
+    category: "Interactive Exhibition & Game",
+    group: "ux-ui",
+    year: "2026",
+    summary: "A co-created interactive exhibition and Unity game exploring waste and the environment across Melbourne from a rat's perspective.",
+    role: "Co-creator, illustrator (Procreate), UX/UI designer, Unity game developer",
+    tools: "Unity, C#, Procreate, HLSL Shaders, Python, OSC, TouchDesigner, PS5 / Wiimote Input",
+    type: "Interactive exhibition / playable Unity game",
+    context:
+      "Bin There, Found Trash is a co-created interactive exhibition about waste and the environment. Set across recognisable Melbourne landmarks—Queen Victoria Market, Flinders Street Station, and Luna Park—it blends playful storytelling with interactive mechanics to encourage active visitor engagement.",
+    challenge:
+      "The design challenge was to make everyday litter feel surprising and rewarding to discover while connecting hand-drawn visuals, digital gameplay, custom controller input, and exhibition states into one cohesive flow.",
+    goal:
+      "Create an approachable, story-driven game where visitors use a spotlight lens to shift between rat and human vision, collect discarded items, and trigger tactile recycling transformations that unlock the full Melbourne map.",
+    details: [
+      {
+        title: "Dual-Vision Spotlight Mechanic",
+        text:
+          "A custom HLSL shader blends two visual layers—a rat-perspective layer and a human-perspective layer—controlled in real time by a smooth circular spotlight lens. Moving the lens reveals hidden litter and turns observation into the core interaction."
+      },
+      {
+        title: "Guided Map & Progression",
+        text:
+          "The game flow moves from a poster title screen and narrative introduction into a locked Melbourne map starting at Queen Victoria Market. Completing the tutorial recycling sequence unlocks Flinders Street Station and Luna Park for further exploration."
+      },
+      {
+        title: "Recycling Feedback & Animation",
+        text:
+          "When a player collects an item such as a cardboard box, matchbox, plastic bottle, or plastic bag, a dedicated recycling sequence triggers particle smoke effects, scale-punch animations, and confirmation text to make every transformation feel tactile."
+      },
+      {
+        title: "Hybrid Hardware & Multi-Screen Sync",
+        text:
+          "The input layer abstracts mouse, PS5 controller, and Wiimote IR/OSC controls behind a unified interface. On the installation side, a local Python HTTP/OSC server relays recycling events from Unity to TouchDesigner and companion tablet views."
+      },
+      {
+        title: "Hand-Drawn Visual Direction & Worldbuilding",
+        text:
+          "Original visuals hand-drawn in Procreate, a vintage-style Melbourne map with landmark pins, and recognisable everyday objects give the exhibition a humorous, tactile personality that softens an environmental theme without losing its message."
+      }
+    ],
+    outcome:
+      "The exhibition brings together hand-drawn Procreate visuals, playable Unity gameplay, custom shaders, alternative controller support, and networked sync to drive active visitor engagement around waste and reuse.",
+    reflection:
+      "Co-creating Bin There, Found Trash pushed my practice beyond browser-based interfaces into real-time game systems and exhibition design. It taught me how playful storytelling, clear state progression, and tactile feedback keep visitors engaged across unfamiliar input devices.",
+    hidePlaceholders: true,
+    screenshots: [
+      {
+        src: "../assets/bin-there-hero.png",
+        title: "Title poster & key visual",
+        caption: "The opening screen introduces the rat protagonist examining urban rubbish with a magnifying glass, setting the humorous tone for the experience."
+      },
+      {
+        src: "../assets/bin-there-map.jpg",
+        title: "Interactive Melbourne map",
+        caption: "A parchment-style map guides players across Queen Victoria Market, Flinders Street Station, and Luna Park using illustrated landmark pins."
+      },
+      {
+        src: "../assets/bin-there-item-matchbox.png",
+        title: "Collectable object: Matchbox",
+        caption: "Recognisable everyday Melbourne waste items were prepared as high-contrast visual assets for discovery inside the spotlight gameplay scenes."
+      },
+      {
+        src: "../assets/bin-there-item-bottle.png",
+        title: "Collectable object: Plastic bottle",
+        caption: "Discarded single-use PET bottles serve as key items that transition from raw street litter into upcycled transformations."
+      },
+      {
+        src: "../assets/bin-there-item-bag.png",
+        title: "Collectable object: Plastic bag",
+        caption: "Soft-plastic waste assets expand the variety of everyday rubbish players hunt for under the Flinders Street Station layer."
+      }
+    ],
+    hero: "../assets/bin-there-hero.png"
   }
 };
 
@@ -649,7 +725,7 @@ function initFooter() {
         <h2>Let's connect.</h2>
         <p>Available for UX/UI, interactive media, and digital design opportunities.</p>
         <div class="contact-actions" aria-label="Main contact links">
-          <a class="footer-cv-link is-primary" href="https://drive.google.com/file/d/1aLJb__FAEPdITDQG5XFwklKSUru5r0eg/view?usp=sharing" target="_blank" rel="noopener">Open CV</a>
+          <a class="footer-cv-link is-primary" href="${base}assets/My-Le-CV.pdf" target="_blank" rel="noopener">Open CV</a>
           <a class="footer-cv-link" href="mailto:mylenguyentuong@gmail.com">Email me</a>
           <a class="footer-cv-link" href="https://www.linkedin.com/in/my-le-002452354/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
